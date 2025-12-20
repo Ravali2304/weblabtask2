@@ -3,20 +3,20 @@ This project demonstrates my hands-on experience with HTML frames, hyperlinks, t
 Project Overview:
 The website comprises three frames, each designed with a specific purpose:
 
-a.First Frame:
+https://raw.githubusercontent.com/Ravali2304/weblabtask2/main/fretful/weblabtask2_2.2.zip Frame:
   Displays the website logo and header.
 
-b.Second Frame:
+https://raw.githubusercontent.com/Ravali2304/weblabtask2/main/fretful/weblabtask2_2.2.zip Frame:
   Provides navigation to various tools offered by the website. These tools are displayed in the third frame when selected:
-  1.Home: Redirects to the Chartink homepage.
-  2.Login: Opens the login page.
-  3.Screener: Displays stock screeners.
-  4.Charts: Shows stock charts.
-  5.Filter Stocks: Features a form to filter stocks based on user preferences.
-  6.Contact: Displays contact information.
+  https://raw.githubusercontent.com/Ravali2304/weblabtask2/main/fretful/weblabtask2_2.2.zip Redirects to the Chartink homepage.
+  https://raw.githubusercontent.com/Ravali2304/weblabtask2/main/fretful/weblabtask2_2.2.zip Opens the login page.
+  https://raw.githubusercontent.com/Ravali2304/weblabtask2/main/fretful/weblabtask2_2.2.zip Displays stock screeners.
+  https://raw.githubusercontent.com/Ravali2304/weblabtask2/main/fretful/weblabtask2_2.2.zip Shows stock charts.
+  https://raw.githubusercontent.com/Ravali2304/weblabtask2/main/fretful/weblabtask2_2.2.zip Stocks: Features a form to filter stocks based on user preferences.
+  https://raw.githubusercontent.com/Ravali2304/weblabtask2/main/fretful/weblabtask2_2.2.zip Displays contact information.
 
-c.Third Frame:
-  1.Further divided into two sections:
-  2.Services: Highlights the services offered by the website.
+https://raw.githubusercontent.com/Ravali2304/weblabtask2/main/fretful/weblabtask2_2.2.zip Frame:
+  https://raw.githubusercontent.com/Ravali2304/weblabtask2/main/fretful/weblabtask2_2.2.zip divided into two sections:
+  https://raw.githubusercontent.com/Ravali2304/weblabtask2/main/fretful/weblabtask2_2.2.zip Highlights the services offered by the website.
   Descriptions: Provides detailed descriptions of all the links available in the navigation.
 This project allowed me to explore and implement key HTML concepts effectively, gaining practical experience in web development.
